@@ -1,0 +1,19 @@
+---
+title: "About"
+image: images/IMG_5782.PNG
+about:
+  template: trestles
+  image-width: 20em
+  image-shape: rounded
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com
+    - icon: inboxes
+      text: Contact Me
+      href: mailto:crb070@uark.edu
+---
+
+About Me
+
+I am a Sophomore Industrial Engineering (IE) and Operations Analytics major at the University of Arkansas in Fayetteville, AR. I am currently serving as a Peer Mentor for the Freshman Engineering Program.
