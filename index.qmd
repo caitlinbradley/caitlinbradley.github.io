@@ -1,6 +1,6 @@
 ---
 title: "About"
-image: images/IMG_5782.PNG
+image: profile.jpeg
 about:
   template: trestles
   image-width: 20em
