@@ -3,9 +3,9 @@
     "path": "C:/Users/c_bra/Downloads/Intro to IE/E Portfolio Project - Caitlin Bradley/about.qmd",
     "project_path": "about.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "1285631158",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1796698353272.0,
     "source_on_save": false,
     "relative_order": 3,
@@ -18,14 +18,14 @@
         "rmdVisualCollapsedChunks": "",
         "cursorPosition": "0,0",
         "scrollLine": "0",
-        "rmdVisualModeLocation": "306:0"
+        "rmdVisualModeLocation": "569:233.5"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796698740,
+    "lastKnownWriteTime": 1796699470,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796699241376,
+    "last_content_update": 1796699470204,
     "read_only": false,
     "read_only_alternatives": []
 }
