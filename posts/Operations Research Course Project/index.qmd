@@ -1,8 +1,38 @@
 ---
-title: "Operations Research Course Project"
+title: "Could high-speed trains replace air travel within the state of California?"
 author: "Caitlin Bradley, Claire Thompson"
 date: "2026-12-07"
 image: "ORCourseProject.png"
 ---
 
-Project Overview
+## Project Summary and Skills Used
+
+We built a mixed-integer program in AMPL/CPLEX to test whether high-speed rail transportation could replace in-state flights in California. The model determines which stations and connections to build and how many passengers ride on each route. The model aims to minimize construction costs, operation costs andreduce travel time under budget and capacity constraints. We used the Bureau of Transportation Statistics flight data, international high-speed rail speeds, and published cost estimates to support our data. 
+
+Skills: 
+- Optimization Modeling
+- AMPL
+- Data Cleaning with Excel
+
+
+## Project Development Process
+
+Our project was inspired by Italy's rail network, Claire and I visited Hitachi Rail in Pistoria, IT, we wanted to see whether a US high speed train network could be viable. We initially set out to find the demand for all city-to-city travel to predict demand, however decided to narrow the question to air travel as ground travel data was difficult to find. Our final result was much different than our expectations. We expected budget to drive the network, but construction cost per mile mattered more. This led us to pivot on our initial parameters, adjusting construction costs to match the European-level costs. 
+
+
+## Key Features or Highlights
+
+![This figure displays our objective function and constraints for our high-speed train model.](VIsual1.png)
+ 
+![This figure displays a bar chart of data filtering steps beside a map of candidate rail links in California.](Visual2.png)
+
+![This figure shows that no stations are built at any budget, indicating that budget was not the limiting factor, leading us to switch to European-level construction costs.](Visual3.png)
+
+![This figure displays how budget affects the number of stations, rail passengers, and yearly cost after switching to European-level construction costs.](Visual4.png)
+
+![This figure displays our 11-station coastal rail network](Visual5.png)
+
+## Reflection 
+
+One of my biggest takeaways from this project would be that although our intial model did not produce what we had expected, it does not mean that  it is not a meaningful result. The solution to our first model was that no stations were built and no connections were made, that infomed us that we needed to focus on the construction cost, allowing us to pivot in a new direction and generate another solution with some shifted parameters.
+

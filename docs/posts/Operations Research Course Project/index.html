@@ -9,7 +9,7 @@
 <meta name="author" content="Caitlin Bradley, Claire Thompson">
 <meta name="dcterms.date" content="2026-12-07">
 
-<title>Operations Research Course Project – E Portfolio Project - Caitlin Bradley</title>
+<title>Could high-speed trains replace air travel within the state of California? – E Portfolio Project - Caitlin Bradley</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -133,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Operations Research Course Project</h1>
+      <h1 class="title">Could high-speed trains replace air travel within the state of California?</h1>
                       </div>
   </div>
     
@@ -169,9 +169,54 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>Project Overview</p>
+<section id="project-summary-and-skills-used" class="level2">
+<h2 class="anchored" data-anchor-id="project-summary-and-skills-used">Project Summary and Skills Used</h2>
+<p>We built a mixed-integer program in AMPL/CPLEX to test whether high-speed rail transportation could replace in-state flights in California. The model determines which stations and connections to build and how many passengers ride on each route. The model aims to minimize construction costs, operation costs andreduce travel time under budget and capacity constraints. We used the Bureau of Transportation Statistics flight data, international high-speed rail speeds, and published cost estimates to support our data.</p>
+<p>Skills: - Optimization Modeling - AMPL - Data Cleaning with Excel</p>
+</section>
+<section id="project-development-process" class="level2">
+<h2 class="anchored" data-anchor-id="project-development-process">Project Development Process</h2>
+<p>Our project was inspired by Italy’s rail network, Claire and I visited Hitachi Rail in Pistoria, IT, we wanted to see whether a US high speed train network could be viable. We initially set out to find the demand for all city-to-city travel to predict demand, however decided to narrow the question to air travel as ground travel data was difficult to find. Our final result was much different than our expectations. We expected budget to drive the network, but construction cost per mile mattered more. This led us to pivot on our initial parameters, adjusting construction costs to match the European-level costs.</p>
+</section>
+<section id="key-features-or-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="key-features-or-highlights">Key Features or Highlights</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="VIsual1.png" class="img-fluid figure-img"></p>
+<figcaption>This figure displays our objective function and constraints for our high-speed train model.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Visual2.png" class="img-fluid figure-img"></p>
+<figcaption>This figure displays a bar chart of data filtering steps beside a map of candidate rail links in California.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Visual3.png" class="img-fluid figure-img"></p>
+<figcaption>This figure shows that no stations are built at any budget, indicating that budget was not the limiting factor, leading us to switch to European-level construction costs.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Visual4.png" class="img-fluid figure-img"></p>
+<figcaption>This figure displays how budget affects the number of stations, rail passengers, and yearly cost after switching to European-level construction costs.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Visual5.png" class="img-fluid figure-img"></p>
+<figcaption>This figure displays our 11-station coastal rail network</figcaption>
+</figure>
+</div>
+</section>
+<section id="reflection" class="level2">
+<h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
+<p>One of my biggest takeaways from this project would be that although our intial model did not produce what we had expected, it does not mean that it is not a meaningful result. The solution to our first model was that no stations were built and no connections were made, that infomed us that we needed to focus on the construction cost, allowing us to pivot in a new direction and generate another solution with some shifted parameters.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

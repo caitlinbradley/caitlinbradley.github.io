@@ -9,9 +9,37 @@
   {
     "objectID": "posts/Operations Research Course Project/index.html",
     "href": "posts/Operations Research Course Project/index.html",
-    "title": "Operations Research Course Project",
+    "title": "Could high-speed trains replace air travel within the state of California?",
     "section": "",
-    "text": "Project Overview"
+    "text": "We built a mixed-integer program in AMPL/CPLEX to test whether high-speed rail transportation could replace in-state flights in California. The model determines which stations and connections to build and how many passengers ride on each route. The model aims to minimize construction costs, operation costs andreduce travel time under budget and capacity constraints. We used the Bureau of Transportation Statistics flight data, international high-speed rail speeds, and published cost estimates to support our data.\nSkills: - Optimization Modeling - AMPL - Data Cleaning with Excel"
+  },
+  {
+    "objectID": "posts/Operations Research Course Project/index.html#project-summary-and-skills-used",
+    "href": "posts/Operations Research Course Project/index.html#project-summary-and-skills-used",
+    "title": "Could high-speed trains replace air travel within the state of California?",
+    "section": "",
+    "text": "We built a mixed-integer program in AMPL/CPLEX to test whether high-speed rail transportation could replace in-state flights in California. The model determines which stations and connections to build and how many passengers ride on each route. The model aims to minimize construction costs, operation costs andreduce travel time under budget and capacity constraints. We used the Bureau of Transportation Statistics flight data, international high-speed rail speeds, and published cost estimates to support our data.\nSkills: - Optimization Modeling - AMPL - Data Cleaning with Excel"
+  },
+  {
+    "objectID": "posts/Operations Research Course Project/index.html#project-development-process",
+    "href": "posts/Operations Research Course Project/index.html#project-development-process",
+    "title": "Could high-speed trains replace air travel within the state of California?",
+    "section": "Project Development Process",
+    "text": "Project Development Process\nOur project was inspired by Italy’s rail network, Claire and I visited Hitachi Rail in Pistoria, IT, we wanted to see whether a US high speed train network could be viable. We initially set out to find the demand for all city-to-city travel to predict demand, however decided to narrow the question to air travel as ground travel data was difficult to find. Our final result was much different than our expectations. We expected budget to drive the network, but construction cost per mile mattered more. This led us to pivot on our initial parameters, adjusting construction costs to match the European-level costs."
+  },
+  {
+    "objectID": "posts/Operations Research Course Project/index.html#key-features-or-highlights",
+    "href": "posts/Operations Research Course Project/index.html#key-features-or-highlights",
+    "title": "Could high-speed trains replace air travel within the state of California?",
+    "section": "Key Features or Highlights",
+    "text": "Key Features or Highlights\n\n\n\nThis figure displays our objective function and constraints for our high-speed train model.\n\n\n\n\n\nThis figure displays a bar chart of data filtering steps beside a map of candidate rail links in California.\n\n\n\n\n\nThis figure shows that no stations are built at any budget, indicating that budget was not the limiting factor, leading us to switch to European-level construction costs.\n\n\n\n\n\nThis figure displays how budget affects the number of stations, rail passengers, and yearly cost after switching to European-level construction costs.\n\n\n\n\n\nThis figure displays our 11-station coastal rail network"
+  },
+  {
+    "objectID": "posts/Operations Research Course Project/index.html#reflection",
+    "href": "posts/Operations Research Course Project/index.html#reflection",
+    "title": "Could high-speed trains replace air travel within the state of California?",
+    "section": "Reflection",
+    "text": "Reflection\nOne of my biggest takeaways from this project would be that although our intial model did not produce what we had expected, it does not mean that it is not a meaningful result. The solution to our first model was that no stations were built and no connections were made, that infomed us that we needed to focus on the construction cost, allowing us to pivot in a new direction and generate another solution with some shifted parameters."
   },
   {
     "objectID": "posts/Computing Methods 2 Final Project/index.html",
@@ -88,6 +116,6 @@
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Operations Research Course Project\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\nCaitlin Bradley, Claire Thompson\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting Amateur Performance on PGA Tour Courses and Optimizing Regional US Course Routes\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\nCaitlin Bradley, Shae Rose, Alex Espey\n\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Team Project\n\n\n\n\n\n\n\n\nApr 29, 2026\n\n\nMe, Shelly Nguyen, Kade Lewallen, Reagan Stone\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nJan 31, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJan 28, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Could high-speed trains replace air travel within the state of California?\n\n\n\n\n\n\n\n\nDec 7, 2026\n\n\nCaitlin Bradley, Claire Thompson\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting Amateur Performance on PGA Tour Courses and Optimizing Regional US Course Routes\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\nCaitlin Bradley, Shae Rose, Alex Espey\n\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Team Project\n\n\n\n\n\n\n\n\nApr 29, 2026\n\n\nMe, Shelly Nguyen, Kade Lewallen, Reagan Stone\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nJan 31, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJan 28, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   }
 ]
