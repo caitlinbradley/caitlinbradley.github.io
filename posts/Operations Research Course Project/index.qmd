@@ -1,6 +1,10 @@
 ---
 title: "Could high-speed trains replace air travel within the state of California?"
-author: "Caitlin Bradley, Claire Thompson"
+authors: 
+- name: "Caitlin Braddley"
+  url: https://caitlinbradley.github.io
+- name: "Claire Thompson"
+  url: https://clairethompson15.github.io
 date: "2026-12-07"
 image: "ORCourseProject.png"
 ---
